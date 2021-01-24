@@ -24,7 +24,7 @@ This year we are inviting groups to use this hackathon to self-organise and sync
 ## Schedule 
 in eastern time zone
 
-6 am - aNG - Architecture
+6 am - [aNG - Architecture](https://github.com/OpenConsent/Jan28-2021_Data-Privacy-Legal-Hackathon/wiki/aNG---Architecture)
 7:00 
 8:00 
 9:00 
