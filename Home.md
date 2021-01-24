@@ -15,11 +15,14 @@ This year we are inviting groups to use this hackathon to self-organise and sync
 # Sessions Proposed (list yours here) 
 * aNG - Architecture 
 
-# Intro Sessions Proposed 
-* Computation Privacy Legal Hacking
+# Intro Sessions Proposed to discuss Computation Privacy Legal Hacking
 * Enforceable privacy rights
 * Privacy as Expected: Consent Gateway
-* 2 Factor Consent 
+* 2FC (2 Factor Consent) 
+* OPN Cyber Notary
+* Digital Ledger Consent Technology
+* Privacy Broadcasting
+
 
 ## Schedule 
 in eastern time zone
