@@ -16,23 +16,24 @@ This year we are inviting groups to use this hackathon to self-organise and sync
 * aNG - Architecture 
 
 # Intro Sessions Proposed to discuss Computation Privacy Legal Hacking
-* Enforceable privacy rights
-* Privacy as Expected: Consent Gateway
-* 2FC (2 Factor Consent) 
-* OPN Cyber Notary
-* Digital Ledger Consent Technology
+* Consent by Design and Enforceable privacy rights * 
+* Privacy Agreements
+* Unified Notice Control Language (UNCL)
+* Contract Notice Receipt - 
+* Mark 2FC (2 Factor Consent) 
+* Tim - Receipt for Data Transfer Liability 
+* Jan = Digital Ledger Consent Technology 
 * Privacy Broadcasting
 
 
 ## Schedule 
 in eastern time zone
 
-6 am - [aNG - Architecture](https://github.com/OpenConsent/Jan28-2021_Data-Privacy-Legal-Hackathon/wiki/aNG---Architecture)
-7:00 
-8:00 
-9:00 
-10:00 
-11:00
+10:00 - Intro Session 
+-
+- 
+- 
+11:00 - 
 12:00 - Lunch
 12:30 - Demo Sessions
 12:35 - Demo 1
