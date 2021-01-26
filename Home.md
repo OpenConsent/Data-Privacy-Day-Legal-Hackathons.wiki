@@ -3,6 +3,14 @@ Welcome to the Jan28-2021_Data-Privacy-Legal-Hackathon wiki!
 # Data-Privacy-Legal-Hackathon Workshop
 * Computation Privacy Legal Hacking * 
 
+Agenda
+10:00am - 2:00 pm Edt - 
+* for Computational Legal Privacy Hacking (CLPH) Workshop * 
+* Intro-s To Hacking on Public Tools Tracks this year - 
+
+2:00 - 3:00 Open Space - (plan, organise, overcome) 
+**
+
 This year we are inviting groups to use this hackathon to self-organise and synchronise efforts, suggest sessions below and we can schedule them during them asynchrounously.  When you propose a session, please make a page for your session and then add a summary, and call connecting information.  People can also add their names to this page in support of this session and even add topics to sessions. 
 
 # Invited groups
