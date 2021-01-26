@@ -37,9 +37,10 @@ This year we are inviting groups to use this hackathon to self-organise and sync
 ## Schedule 
 in eastern time zone
 
-10:00 - Intro Session 
+10:00 - Intro Sessions 
 -
 - 
+-
 - 
 11:00 - 
 12:00 - Lunch
@@ -53,8 +54,7 @@ in eastern time zone
 
 # Propose Topic Tracks for 2021 DDG Landscape
 * International Data Privacy Interop  
-* Covid Credentials and Immunisations Passport
-* Children Surveillance, eLearning and Parental Consent (Do Not Track)
+* Covid Credentials in an Immunisations Passport
+* Children Surveillance, eLearning and Parental Consent (Do Not Track 4 Real)
 * Privacy Broadcasting
-* Physical Privacy, (Consented Surveillance)
-* Video Surveillance & Facial Recognition
+* Physical Privacy, (Consented Surveillance) Video Surveillance & Facial Recognition
