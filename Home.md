@@ -6,12 +6,9 @@ Welcome to the Jan28-2021_Data-Privacy-Legal-Hackathon wiki!
 Agenda
 10:00am - 2:00 pm Edt - 
 * for Computational Legal Privacy Hacking (DLPH) Workshop * 
+* Agenda is below
 * Intro-s To Hacking on Public Tools Tracks this year - 
 https://global.gotomeeting.com/join/562338533
-
-* for Computational Legal Privacy Hacking (CLPH) Workshop * 
-* Intro-s To Hacking on Public Tools Tracks this year - 
-
 
 2:00 - 3:00 Open Space - (plan, organise, overcome) 
 **
@@ -33,27 +30,21 @@ This year we are inviting groups to use this hackathon to self-organise and sync
 * Privacy Agreements
 * Unified Notice Control Language (UNCL)
 * Contract Notice Receipt - 
-* Mark 2FC (2 Factor Consent) 
-* Tim - Receipt for Data Transfer Liability 
-* Jan = Digital Ledger Consent Technology 
-* Privacy Broadcasting
-
 
 ## Schedule 
 in eastern time zone
 
 10:00 - Intro Sessions 
--
-- 
--
-- 
-11:00 - 
+- Quick concept overviews - 
+
+* Enforceable privacy rights with Notice Receipts
+11:00 - Legal Hacking Privacy Policies and Terms of Use
 12:00 - Lunch
-12:30 - Demo Sessions
-12:35 - Demo 1
-12:50 - Demo 2
-1:10 - Demo 3
-1:30 - Demo 4
+12:30 - Demo & Topic Sessions
+12:35 - Demo 1 -  Mark 2FC (2 Factor Consent) - for consent by design and Privacy Broadcasting)
+12:50 - Demo 2 * Jan = Digital Ledger Consent Technology  
+1:10 - Demo 3 * Tim - Receipt for Data Transfer Liability 
+1:30 - Demo 4 * Fair&Smart
 1:45 - Demo 5
 2:00 - Wrap 
 
