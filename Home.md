@@ -38,7 +38,7 @@ in eastern time zone
 
 10:00 - Intro Sessions 
 - Quick concept overviews - 
-* 10:10 - Topic 1 -  27560 - Delegation of Authority & Transborder flows
+* 10:10 - Topic 1 -  [27560](https://github.com/OpenConsent/Data-Privacy-Day-Legal-Hackathons/wiki/27560---Field-Inputs---Delegation-and-Transborder-Fields) - Delegation of Authority & Transborder flows
 * 10:25 - Topic 2 * Jan = Digital Ledger Consent Technology  
 * 10:40 - Topic 3 * Tim - Receipt for Data Transfer Liability 
 * 10:55 - Topic 4 * Legal Hacking: Contract Receipt Type - 
