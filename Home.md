@@ -8,6 +8,7 @@ Agenda
 * for Computational Legal Privacy Hacking (DLPH) Workshop * 
 * Agenda is below
 * Intro-s To Hacking on Public Tools Tracks this year - 
+* Review of ISO 27560 Comments Due to ISO this weekend 
 
 Dial In Details: https://global.gotomeeting.com/join/562338533
 
