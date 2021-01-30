@@ -8,7 +8,8 @@ Agenda
 * for Computational Legal Privacy Hacking (DLPH) Workshop * 
 * Agenda is below
 * Intro-s To Hacking on Public Tools Tracks this year - 
-https://global.gotomeeting.com/join/562338533
+
+Dial In Details: https://global.gotomeeting.com/join/562338533
 
 2:00 - 3:00 Open Space - (plan, organise, overcome) 
 **
