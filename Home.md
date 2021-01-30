@@ -38,20 +38,19 @@ in eastern time zone
 
 10:00 - Intro Sessions 
 - Quick concept overviews - 
-10:10 - Topic 1 -  27560 - Delegation of Authority & Transborder flows
-10:25 - Topic 2 * Jan = Digital Ledger Consent Technology  
-10:40 - Topic 3 * Tim - Receipt for Data Transfer Liability 
-10:55 - Topic 4 * Legal Hacking: Contract Receipt Type - Privacy Policies and Terms of Use
-* Enforceable privacy rights with Notice Receipts
-11:00 - Architecture - aNG + ToiP
-12:00 - Lunch Break - Split Sessions - 30 min on a Topic 
-12:30 - Topic Sessions
-12:35 - Topic 1 -  Mark 2FC (2 Factor Consent) - for consent by design and Privacy Broadcasting)
-12:50 - Topic 2 *  
-1:10 - Topic 3 * 
-1:30 - Topic 4 * 
-1:45 - Topic 5 * Working on the Landscape 
-2:00 - Wrap 
+* 10:10 - Topic 1 -  27560 - Delegation of Authority & Transborder flows
+* 10:25 - Topic 2 * Jan = Digital Ledger Consent Technology  
+* 10:40 - Topic 3 * Tim - Receipt for Data Transfer Liability 
+* 10:55 - Topic 4 * Legal Hacking: Contract Receipt Type - 
+* 11:00 - Architecture - aNG + ToiP
+* 12:00 - Lunch Break - Split Sessions - 30 min on a Topic 
+* 12:30 - Topic Sessions
+* 12:35 - Topic 1 -  Mark 2FC (2 Factor Consent) - for consent by design and Privacy Broadcasting)
+* 12:50 - Topic 2 *  
+* 1:10 - Topic 3 * 
+* 1:30 - Topic 4 * 
+* 1:45 - Topic 5 * Working on the Landscape 
+* 2:00 - Wrap 
 
 # Propose Topic Tracks for 2021 DDG Landscape
 * International Data Privacy Interop  
